@@ -1,0 +1,67 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to right, #4facfe, #00f2fe);
+}
+
+/* Container */
+.exam-container {
+    max-width: 900px;
+    margin: 30px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+/* Header */
+.exam-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #4facfe;
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+#timer {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* Question Box */
+.question-box {
+    margin: 20px 0;
+    padding: 15px;
+    background: #f4f6f9;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.question-box:hover {
+    background: #eaf4ff;
+}
+
+/* Options */
+label {
+    display: block;
+    margin: 8px 0;
+    cursor: pointer;
+}
+
+/* Button */
+.submit-btn {
+    width: 100%;
+    padding: 15px;
+    background: #4facfe;
+    color: white;
+    border: none;
+    font-size: 18px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.submit-btn:hover {
+    background: #007bff;
+}
